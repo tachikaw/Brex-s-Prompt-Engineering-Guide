@@ -1210,3 +1210,4 @@ Some of the downsides include:
 - :star2: [OpenAI Cookbook](https://github.com/openai/openai-cookbook) :star2:
 - :technologist: [Prompt Hacking](https://learnprompting.org/docs/category/-prompt-hacking) :technologist: 
 - :books: [Dair.ai Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) :books: 
+- [God Tier Prompts](https://www.godtierprompts.com) - A community driven leaderboard where the best prompts rise to the top
